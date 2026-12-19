@@ -1,0 +1,28 @@
+# rules of choosing variable name 
+1) letter,digits,underscore & $ sign allow 
+2) must beging with a $ , _ or a lette 
+3) java script reserved words cannot be used as a variable name 
+4) harry and haRRy are different variable [case sansitive]
+
+#var & let in js 
+1) var is a globally scoped wile let & const are block scoped 
+2) var can be update & re-declared with it scope
+3) let can be update but re-declared 
+4) const nether be update nor br re-declared
+5) var variable are initalized with underfined where as let and const variables are not initialized 
+6) const must be initalized during declaration unlike let and var 
+
+# primitive data type and objets 
+
+primitive data type are a set of basic data type in js 
+
+these are the 7 primitive data type in js 
+1) null                  2) number           3) string                4) symbal           5) underfined            6) boolean          7) biglnt 
+
+# Object 
+  An object in js can be created as follows  
+
+  let o = {
+   "name":"priyanshu",
+   "class":"12th",
+ }
