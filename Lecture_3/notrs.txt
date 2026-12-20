@@ -1,0 +1,145 @@
+L-3  Conditionals & Expressions
+================================
+
+# if, else, if, else ladder
+
+A fragment of code that produces a value is called an expression.
+Every value written literally is an expression, for example: 77 or "Harry"
+
+
+1) Arithmetic operators
+-----------------------
++    Addition
+-    Subtraction
+*    Multiplication
+**   Exponentiation
+/    Division
+%    Modulus
+++   Increment
+--   Decrement
+
+
+2) Assignment operators
+-----------------------
+=      x = y
++=     x = x + y
+-=     x = x - y
+*=     x = x * y
+/=     x = x / y
+%=     x = x % y
+**=    x = x ** y
+
+
+3) Comparison operators
+-----------------------
+==     equal to
+!=     not equal
+===    equal value & type
+!==    not equal value or not equal type
+>      greater than
+<      less than
+>=     greater than or equal to
+<=     less than or equal to
+?      ternary operator
+
+
+4) Logical operators
+--------------------
+&&     logical and
+||     logical or
+!      logical not
+
+Apart from these, we also have type and bitwise operators.
+Bitwise operators perform bit by bit operations on numbers.
+
+Example:   7 + 8 = 15 -> Result
+           (7 and 8 are operands, + is the operator)
+
+
+Comments in JavaScript
+======================
+Sometimes we want our programs to contain a text which is not executed by the JS engine.
+Such a text is called a comment in JavaScript.
+
+# A comment in JS can be written as follows:
+
+let a = 2;  // This is a single line comment   -> Single line comment
+
+/*
+I am a
+multiline
+comment
+*/                                             -> Multiline comment
+
+Sometimes comments are used to prevent the execution of some lines of code.
+
+let Switch = true
+// Switch = false  -> Comment line won't
+
+
+Conditional Statements
+======================
+Sometimes we might have to execute a block of code based on some condition.
+For example, a prompt might ask for the age of the user and if it's greater than 18,
+display a special message.
+
+In JavaScript we have three forms of if ... else statements:
+
+1) if statement
+2) if ... else statement
+3) if ... else if ... else statement
+
+
+# If Statement
+The if statement in JavaScript looks like this:
+
+if (condition) {
+    // execute this code
+}
+
+The if statement evaluates the condition inside the (). If the condition is
+evaluated to true, the code inside the body of if is executed, else the code
+is not executed.
+
+
+# if - else Statement
+The if statement can have an optional else clause.
+The syntax looks something like this:
+
+if (condition) {
+    // block of code if condition true
+}
+else {
+    // block of code if condition false
+}
+
+If the condition is true, code inside if is executed, else code inside the
+else block is executed.
+
+
+# if - else if Statement
+Sometimes we might want to keep rechecking a set of conditions one by one
+until one matches. We use if else if for achieving this.
+
+Syntax of if ... else if ... else looks like this:
+
+if (age > 0) {
+    console.log("A valid age");
+}
+else if (age > 10 && age < 15) {
+    console.log("but you are a kid");
+}
+else {
+    console.log("Invalid Age")
+}
+
+
+# JavaScript ternary operator
+Evaluates a condition and executes a block of code based on the condition.
+
+Condition ? exp1 : exp2
+
+Example syntax of ternary operator looks like this:
+
+(marks > 10) ? 'yes' : 'no'
+  -> if marks are greater than 10, you are passed else not.
