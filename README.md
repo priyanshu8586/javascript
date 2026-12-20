@@ -23,7 +23,7 @@ I believe in learning by doing.
 
 🎯 My Goals
 
-- [ ] Understand JavaScript fundamentals.
+- [✓] Understand JavaScript fundamentals.
 - [ ] Improve logical thinking.
 - [ ] Write clean code.
 - [ ] Understand DOM manipulation.
@@ -53,14 +53,14 @@ Termux| Mobile Development
 
 01. JavaScript Basics
 
-- [ ] Introduction to JavaScript
-- [ ] Variables
-- [ ] var, let and const
-- [ ] Data Types
-- [ ] Strings
-- [ ] Numbers
-- [ ] Boolean
-- [ ] Null and Undefined
+- [✓] Introduction to JavaScript
+- [✓] Variables
+- [✓] var, let and const
+- [✓] Data Types
+- [✓] Strings
+- [✓] Numbers
+- [✓] Boolean
+- [✓] Null and Undefined
 - [ ] Operators
 - [ ] Type Conversion
 - [ ] Type Checking
