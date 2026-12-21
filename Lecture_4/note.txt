@@ -1,0 +1,74 @@
+L-4  JS Loops & Functions
+=========================
+
+We use loops to perform repeated actions.
+For example: if you are assigned a task of printing numbers from 1 to 100,
+it will be very hectic to do it manually. Loops help us automate such tasks.
+
+
+# Types of loops in JavaScript
+
+1. for loop        -> loop a block of code a number of times
+2. for in loop     -> loops through the keys of an object
+3. for of loop     -> loops through the values of an object
+4. while loop      -> loops a block based on a specified condition
+5. do-while loop   -> while loop variant which runs at least once
+
+
+# The for loop
+
+The syntax of a for loop looks something like:
+
+for (statement 1; statement 2; statement 3) {
+    // code to be executed
+}
+
+-> Statement 1 is executed one time.
+-> Statement 2 is the condition based on which the loop runs
+   (loop body is executed).
+-> Statement 3 is executed every time the loop body is executed.
+
+
+# The for-in loop
+
+The syntax of for-in loop looks like this:
+
+for (key in object) {
+    // code to be executed
+}
+
+Note -> for-in loops also work with arrays, which will be discussed in the
+        later videos.
+
+
+# The for-of loop
+
+The syntax of for-of loop looks like this:
+
+for (variable of iterable) {      // variable: for every iteration
+    // code
+}                                 // iterable: iterable data structures
+                                  // like arrays, strings etc.
+
+
+# The while loop
+
+The syntax of while loop looks like this:
+
+while (condition) {
+    // code to be executed
+}
+
+Note: If the condition never becomes false, the loop will never end and
+      this can crash the runtime.
+
+
+# The do-while loop
+
+The do while loop's syntax looks like this:
+
+do {
+    // code to be executed  => executed at least once
+}
+while (condition)
+
