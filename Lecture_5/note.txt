@@ -1,0 +1,30 @@
+L-5  JS Functions
+=================
+
+A JS function is a block of code designed to perform a particular task.
+
+Syntax of a function looks something like this:
+
+function myfunc() {
+    // code
+}
+
+function bindfunc(parameter1, parameter2) {     // function with parameters
+    // code
+}
+-> Here the parameters behave as local variables.
+
+bindfunc(7, 8)
+
+Function invocation is a way to use the code inside the function.
+
+A function can also return a value.
+The value is "returned" back to the caller.
+
+const sum = (a, b) => {          // another way to create & use the function
+    let c = a + b;
+    return c;                    // => Returns the sum
+}
+
+let y = sum(1, 3)
+console.log(y)   -> Prints 4
