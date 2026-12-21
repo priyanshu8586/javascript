@@ -61,19 +61,19 @@ Termux| Mobile Development
 - [✓] Numbers
 - [✓] Boolean
 - [✓] Null and Undefined
-- [ ] Operators
+- [✓] Operators
 - [ ] Type Conversion
 - [ ] Type Checking
 - [ ] Console Methods
 
 02. Conditional Statements
 
-- [ ] if Statement
-- [ ] if-else
-- [ ] else-if
+- [✓] if Statement
+- [✓] if-else
+- [✓] else-if
 - [ ] Nested Conditions
 - [ ] Switch Statement
-- [ ] Ternary Operator
+- [✓] Ternary Operator
 
 03. Loops
 
