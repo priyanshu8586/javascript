@@ -2,11 +2,15 @@
 function getAdjective() {
     let random = Math.floor(Math.random() * 3) + 1;
 
+    console.log(random);
+  
     if (random === 1) {
         return "Crazy";
-    } else if (random === 2) {
+    } 
+    else if (random === 2) {
         return "Amazing";
-    } else {
+    } 
+    else {
         return "Fire";
     }
 }
@@ -14,11 +18,15 @@ function getAdjective() {
 function getShopName() {
     let random = Math.floor(Math.random() * 3) + 1;
 
+  console.log(random);
+  
     if (random === 1) {
         return "Engine";
-    } else if (random === 2) {
+    } 
+    else if (random === 2) {
         return "Foods";
-    } else {
+    } 
+    else {
         return "Garments";
     }
 }
@@ -26,6 +34,8 @@ function getShopName() {
 function getAnotherWord() {
     let random = Math.floor(Math.random() * 3) + 1;
 
+  console.log(random);
+  
     if (random === 1) {
         return "Bros";
     } else if (random === 2) {
