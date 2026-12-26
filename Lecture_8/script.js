@@ -20,62 +20,50 @@ Hub
 
 */
 
+function adjective(){
+  let random = Math.floor(Math.random() * 3)+ 1;
+ 
+  if (random === 1 ){
+    return "Crazy";
+  }
+  else if (random === 2){
+    return "Amazing";
+  }
+  else{
+    return "Fire";
+  }
+} 
 
+function shop_name(){
+  let random= Math.floor(Math.random() * 3) + 1;
 
+  if (random === 1 ){
+    return "Engine";
+  }
 
-function getAdjective() {
-    let random = Math.floor(Math.random() * 3) + 1;
+  else if (random === 2 ){
+    return "food";
+  }
 
-    console.log(random);
-  
-    if (random === 1) {
-        return "Crazy";
-    } 
-    else if (random === 2) {
-        return "Amazing";
-    } 
-    else {
-        return "Fire";
-    }
+  else{
+    return "crarments";
+  }
 }
 
-function getShopName() {
-    let random = Math.floor(Math.random() * 3) + 1;
+function another(){
+  let random = Math.floor(Math.random() * 3 )+ 1;
 
-  console.log(random);
-  
-    if (random === 1) {
-        return "Engine";
-    } 
-    else if (random === 2) {
-        return "Foods";
-    } 
-    else {
-        return "Garments";
-    }
+  if (random===1){
+    return "Brros"
+  }
+
+  else if (random === 3 ){
+    return "Limited";
+  }
+
+  else{
+    return "Hub"
+  }
 }
 
-function getAnotherWord() {
-    let random = Math.floor(Math.random() * 3) + 1;
-
-  console.log(random);
-  
-    if (random === 1) {
-        return "Bros";
-    } else if (random === 2) {
-        return "Limited";
-    } else {
-        return "Hub";
-    }
-}
-
-// Generate business name
-function generateBusinessName() {
-    let adjective = getAdjective();
-    let shop = getShopName();
-    let another = getAnotherWord();
-
-    return adjective + " " + shop + " " + another;
-}
-
-console.log(generateBusinessName());
+console.log(`${adjective()} ${shop_name()} ${another()}`)
